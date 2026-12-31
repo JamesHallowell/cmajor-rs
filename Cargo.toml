@@ -15,7 +15,7 @@ indexmap = { version = "2.2.6", features = ["serde"] }
 libloading = "0.9.0"
 serde = { version = "1.0.188", features = ["derive"] }
 serde_json = { version = "1.0.107", features = ["preserve_order"] }
-smallvec = { version = "1.11.1", features = ["serde"] }
+smallvec = { version = "2.0.0", features = ["serde"] }
 thiserror = "2.0.3"
 
 [dev-dependencies]
